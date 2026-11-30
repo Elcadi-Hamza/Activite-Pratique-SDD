@@ -9,3 +9,8 @@
 
 ## 1. L'architecture technique du projet
 ![architecture du projet](screenShots/0.png)
+
+## 2. Diagramme de classe global du projet
+
+## 3. le micro-service Customer-Service
+![diagrame de class du customerservice](screenShots/1png)
