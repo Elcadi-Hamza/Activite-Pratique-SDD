@@ -13,4 +13,4 @@
 ## 2. Diagramme de classe global du projet
 
 ## 3. le micro-service Customer-Service
-![diagrame de class du customerservice](screenShots/1png)
+![diagrame de class du customerservice](screenShots/1.png)
