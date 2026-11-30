@@ -10,4 +10,6 @@ Fillier : GLSID-3
 ### [2. Activité Pratique N°2 - Architecture Micro-services avec Spring cloud](A2/README.md)
 ### [3. Activité Pratique N°3 - Event Driven Architecture](A3/README.md)
 ### [4. Activité Pratique N°4 - CQRS et Event Sourcing avec AXON et Spring Cloud](A4/README.md)
+### [5. Activité Pratique N°5 - ](A5/)
+### [6. Activité Pratique N°6 - Examen blanch](A6/README.md)
 
