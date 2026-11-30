@@ -16,4 +16,8 @@
 ![diagrame de class du customerservice](screenShots/1.png)
 
 ## 4. le micro-service Inventory-Service
-![diagrame de class du customerservice](screenShots/2.png)
+![diagrame de class du inventoryservice](screenShots/2.png)
+
+## 5. le micro-service Order-Service
+![diagrame de class du Order-Service](screenShots/3.png)
+
