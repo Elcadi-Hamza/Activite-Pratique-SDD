@@ -21,3 +21,4 @@
 ## 5. le micro-service Order-Service
 ![diagrame de class du Order-Service](screenShots/3.png)
 
+## 6. le micro-service gateway-service
