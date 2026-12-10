@@ -6,6 +6,8 @@
 **Reference : **  https://www.youtube.com/watch?v=GkdfhMiok3c
 ### 1. Télécharger Keycloak 19
 ![https://www.keycloak.org/downloads](0.png) \
+
+### 2. Démarrer Keycloak
 ![.\kc.sh start-dev](img.png) \
 par defaut keycloak travail avec h2 file, but if  you want to work with other dabases 
 par exemplel postgress
@@ -16,37 +18,41 @@ kc.bat start-dv
   --db-username=keycloak
   --db-password=keycloak
 ```
+### 3. Créer un compte Admin
 ![dashboard](img_1.png) \
-creation d'un realm
+
+### 4. Créer une Realm
 ![creating a realm](img_2.png) \
-creation d'un client
+### 5. Créer un client à sécuriser
 ![creation de client_01 avec lid app-test](img_3.png) \
 la partie de web origin
 ![login setting phase](img_4.png) \
 on specifier ici le lien de front end par exemple `http://localhost:4200`. \
-craetion des roles
+### 7. Créer des rôles
 ![CREATION DES ROLES](img_5.png) \
-creation des utilisateurs
+### 8. Affecter les rôles aux utilisateurs
 ![img_6.png](img_6.png) \
 role mapping
 ![img_7.png](img_7.png) \
 endpoints :
 ![img_8.png](img_8.png) \
-
-
-
-
-### 2. Démarrer Keycloak
-### 3. Créer un compte Admin
-### 4. Créer une Realm
-### 5. Créer un client à sécuriser
-### 6. Créer des utilisateurs
-### 7. Créer des rôles
-### 8. Affecter les rôles aux utilisateurs
 ### 9. Avec PostMan :
 #### Tester l'authentification avec le mot de passe
+![img_9.png](img_9.png) \
 #### Analyser les contenus des deux JWT Access Token et Refresh Token
+![img_13.png](img_13.png)
 #### Tester l'authentification avec le Refresh Token
+![img_10.png](img_10.png) \
 #### Tester l'authentification avec Client ID et Client Secret
-#### Changer les paramètres des Tokens Access Token et Refresh Token
+![img_11.png](img_11.png) \
+![img_12.png](img_12.png) \
+
+## Part 2 : Sécuriser une architecture  micro-service Spring Angular avec Keycloak :  
+### Part 2.1 : https://www.youtube.com/watch?v=33B_nQgQaSs
+
+
+
+
+
+
 
