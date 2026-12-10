@@ -59,13 +59,13 @@ http://localhost:8087/api/products
 http://localhost:8087/api/products/P01
 ![img_15.png](img_15.png) \
 #### order-service
-![img_16.png](img_16.png)
+![img_16.png](img_16.png) \
+http://localhost:8088/api/orders/
+![img_17.png](img_17.png) \
+http://localhost:8088/api/orders/d939de9c-6d65-43ed-9eee-7dbfcdcd4657
+![img_18.png](img_18.png) \
 
-
-
-
-
-
+### Part 2.2 : https://www.youtube.com/watch?v=YQRYMKbfJTA
 
 
 

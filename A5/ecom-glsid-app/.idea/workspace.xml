@@ -5,8 +5,12 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="97ca8330-272f-4722-81f1-f5539d2b9479" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/ecom-app-angular/src/app/app-routing-module.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecom-app-angular/src/app/ui/products/products.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecom-app-angular/src/app/ui/products/products.spec.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecom-app-angular/src/app/ui/products/products.ts" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/order-service/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/order-service/src/main/resources/application.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/screenShots/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/screenShots/README.md" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/../../Projet" beforeDir="false" afterPath="$PROJECT_DIR$/../../Projet" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -60,11 +64,16 @@
     "codeWithMe.voiceChat.enabledByDefault": "false",
     "git-widget-placeholder": "main",
     "kotlin-language-version-configured": "true",
+    "nodejs_interpreter_path": "node",
     "nodejs_package_manager_path": "npm",
-    "onboarding.tips.debug.path": "C:/Users/Groot/Desktop/GLSID/MS/TP/A5/ecom-glsid-app/src/main/java/net/hamza/Main.java"
+    "onboarding.tips.debug.path": "C:/Users/Groot/Desktop/GLSID/MS/TP/A5/ecom-glsid-app/src/main/java/net/hamza/Main.java",
+    "ts.external.directory.path": "C:\\Users\\Groot\\Desktop\\GLSID\\MS\\TP\\A5\\ecom-glsid-app\\ecom-app-angular\\node_modules\\typescript\\lib"
   }
 }]]></component>
-  <component name="RunManager" selected="Spring Boot.OrderServiceApplication">
+  <component name="RunManager" selected="npm.Angular CLI Server (ecom-app-angular)">
+    <configuration name="Angular Application (ecom-app-angular)" type="JavascriptDebugType" uri="http://localhost:4200">
+      <method v="2" />
+    </configuration>
     <configuration name="InventoryServiceApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
       <module name="inventory-service" />
       <option name="SPRING_BOOT_MAIN_CLASS" value="net.hamza.inventoryservice.InventoryServiceApplication" />
@@ -78,6 +87,16 @@
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
+    </configuration>
+    <configuration name="Angular CLI Server (ecom-app-angular)" type="js.build_tools.npm">
+      <package-json value="$PROJECT_DIR$/ecom-app-angular/package.json" />
+      <command value="run" />
+      <scripts>
+        <script value="start" />
+      </scripts>
+      <node-interpreter value="project" />
+      <envs />
+      <method v="2" />
     </configuration>
   </component>
   <component name="SharedIndexes">
