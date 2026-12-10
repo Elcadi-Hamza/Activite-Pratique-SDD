@@ -1,6 +1,6 @@
-import {Component, OnInit} from '@angular/core';
-import {HttpClient} from '@angular/common/http';
-import {Router} from '@angular/router';
+import { Component, OnInit, inject, signal } from '@angular/core';
+import { HttpClient } from '@angular/common/http';
+import { Router } from '@angular/router';
 
 @Component({
   selector: 'app-orders',
@@ -8,24 +8,19 @@ import {Router} from '@angular/router';
   templateUrl: './orders.html',
   styleUrl: './orders.css',
 })
-export class Orders implements OnInit{
-  public orders : any
-  constructor(private http : HttpClient, private router : Router ) {
-  }
+export class Orders implements OnInit {
+  private http = inject(HttpClient);
+  private router = inject(Router);
+  orders = signal<any[]>([]);
+
   ngOnInit() {
-    this.http.get("http://localhost:8088/api/orders").subscribe({
-      next: orders => {
-        this.orders = orders;
-      },
-      error: error => {
-        console.log(error);
-      }
-    })
+    this.http.get<any[]>('http://localhost:8088/api/orders').subscribe({
+      next: orders => this.orders.set(orders),
+      error: err => console.error(err),
+    });
   }
 
-  protected getOrderDetails(o : any) {
-    console.log("hjodhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh");
-    console.log(o);
-    this.router.navigateByUrl("/order-details/"+o.id);
+  protected getOrderDetails(o: any) {
+    this.router.navigateByUrl('/order-details/' + o.id);
   }
 }

@@ -10,15 +10,17 @@
         </tr>
         </thead>
         <tbody>
-        <tr *ngFor="let o of orders">
-          <td>{{o.id}}</td>
-          <td>{{o.date}}</td>
-          <td>{{o.state}}</td>
-          <td>{{o.productItems.length}}</td>
-          <td>
-            <button class="btn btn-success" (click)="getOrderDetails(o)">Order Details</button>
-          </td>
-        </tr>
+          @for (o of orders(); track o.id) {
+            <tr>
+              <td>{{ o.id }}</td>
+              <td>{{ o.date }}</td>
+              <td>{{ o.state }}</td>
+              <td>{{ o.productItems.length }}</td>
+              <td>
+                <button class="btn btn-success" (click)="getOrderDetails(o)">Order Details</button>
+              </td>
+            </tr>
+          }
         </tbody>
       </table>
     </div>

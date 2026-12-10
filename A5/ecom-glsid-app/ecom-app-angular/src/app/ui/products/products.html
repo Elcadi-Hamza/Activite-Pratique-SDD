@@ -10,12 +10,14 @@
         </tr>
         </thead>
         <tbody>
-        <tr *ngFor="let p of products">
-          <td>{{p.id}}</td>
-          <td>{{p.name}}</td>
-          <td>{{p.price}}</td>
-          <td>{{p.quantity}}</td>
-        </tr>
+          @for (p of products(); track p.id) {
+            <tr>
+              <td>{{ p.id }}</td>
+              <td>{{ p.name }}</td>
+              <td>{{ p.price }}</td>
+              <td>{{ p.quantity }}</td>
+            </tr>
+          }
         </tbody>
       </table>
     </div>

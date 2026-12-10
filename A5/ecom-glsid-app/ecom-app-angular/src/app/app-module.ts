@@ -1,10 +1,12 @@
-import { APP_INITIALIZER, NgModule } from '@angular/core';
+import { NgModule } from '@angular/core';
 import { BrowserModule } from '@angular/platform-browser';
-import { HTTP_INTERCEPTORS, HttpClientModule } from '@angular/common/http';
+import { provideHttpClient, withInterceptors } from '@angular/common/http';
 import {
-  KeycloakAngularModule,
-  KeycloakBearerInterceptor,
-  KeycloakService,
+  provideKeycloak,
+  createInterceptorCondition,
+  IncludeBearerTokenCondition,
+  INCLUDE_BEARER_TOKEN_INTERCEPTOR_CONFIG,
+  includeBearerTokenInterceptor,
 } from 'keycloak-angular';
 
 import { AppRoutingModule } from './app-routing-module';
@@ -15,9 +17,15 @@ import { Forbidden } from './ui/forbidden/forbidden';
 import { Orders } from './ui/orders/orders';
 import { OrderDetails } from './ui/order-details/order-details';
 
-function initializeKeycloak(keycloak: KeycloakService) {
-  return () =>
-    keycloak.init({
+const urlCondition = createInterceptorCondition<IncludeBearerTokenCondition>({
+  urlPattern: /^http:\/\/localhost:(8087|8088)(\/.*)?$/i,
+});
+
+@NgModule({
+  declarations: [App, Products, Customers, Forbidden, Orders, OrderDetails],
+  imports: [BrowserModule, AppRoutingModule],
+  providers: [
+    provideKeycloak({
       config: {
         url: 'http://localhost:8080',
         realm: 'enset-realm',
@@ -27,24 +35,9 @@ function initializeKeycloak(keycloak: KeycloakService) {
         onLoad: 'check-sso',
         silentCheckSsoRedirectUri: window.location.origin + '/silent-check-sso.html',
       },
-    });
-}
-
-@NgModule({
-  declarations: [App, Products, Customers, Forbidden, Orders, OrderDetails],
-  imports: [BrowserModule, AppRoutingModule, HttpClientModule, KeycloakAngularModule],
-  providers: [
-    {
-      provide: APP_INITIALIZER,
-      useFactory: initializeKeycloak,
-      multi: true,
-      deps: [KeycloakService],
-    },
-    {
-      provide: HTTP_INTERCEPTORS,
-      useClass: KeycloakBearerInterceptor,
-      multi: true,
-    },
+    }),
+    { provide: INCLUDE_BEARER_TOKEN_INTERCEPTOR_CONFIG, useValue: [urlCondition] },
+    provideHttpClient(withInterceptors([includeBearerTokenInterceptor])),
   ],
   bootstrap: [App],
 })

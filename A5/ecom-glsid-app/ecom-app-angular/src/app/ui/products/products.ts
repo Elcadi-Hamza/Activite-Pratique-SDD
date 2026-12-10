@@ -1,5 +1,5 @@
-import {Component, OnInit} from '@angular/core';
-import {HttpClient} from '@angular/common/http';
+import { Component, OnInit, inject, signal } from '@angular/core';
+import { HttpClient } from '@angular/common/http';
 
 @Component({
   selector: 'app-products',
@@ -7,18 +7,14 @@ import {HttpClient} from '@angular/common/http';
   templateUrl: './products.html',
   styleUrl: './products.css',
 })
-export class Products implements OnInit{
-  public products : any;
-  constructor(private http:HttpClient) {
-  }
+export class Products implements OnInit {
+  private http = inject(HttpClient);
+  products = signal<any[]>([]);
+
   ngOnInit() {
-    this.http.get("http://localhost:8087/api/products").subscribe({
-      next : data => {
-        this.products = data;
-      },
-      error : err => {
-        console.log(err);
-      }
-    })
+    this.http.get<any[]>('http://localhost:8087/api/products').subscribe({
+      next: data => this.products.set(data),
+      error: err => console.error(err),
+    });
   }
 }
