@@ -5,11 +5,10 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="97ca8330-272f-4722-81f1-f5539d2b9479" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/ecom-app-angular/src/app/ui/forbidden/forbidden.css" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ecom-app-angular/src/app/ui/forbidden/forbidden.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ecom-app-angular/src/app/ui/forbidden/forbidden.spec.ts" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ecom-app-angular/src/app/ui/forbidden/forbidden.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecom-app-angular/src/app/app-module.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecom-app-angular/src/app/guards/auth-guard.spec.ts" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ecom-app-angular/src/app/app-routing-module.ts" beforeDir="false" afterPath="$PROJECT_DIR$/ecom-app-angular/src/app/app-routing-module.ts" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/../../Projet" beforeDir="false" afterPath="$PROJECT_DIR$/../../Projet" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
