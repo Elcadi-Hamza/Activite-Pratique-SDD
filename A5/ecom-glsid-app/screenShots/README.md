@@ -49,9 +49,15 @@ endpoints :
 
 ## Part 2 : Sécuriser une architecture  micro-service Spring Angular avec Keycloak :  
 ### Part 2.1 : https://www.youtube.com/watch?v=33B_nQgQaSs
+#### Inventory-service
 on creer un projet java puis un micro service `inventory-service`
 avec les dependances :
 ![alt text](image.png)
+on le test
+![img_14.png](img_14.png)
+
+
+
 
 
 
