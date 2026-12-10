@@ -54,7 +54,13 @@ on creer un projet java puis un micro service `inventory-service`
 avec les dependances :
 ![alt text](image.png)
 on le test
-![img_14.png](img_14.png)
+http://localhost:8087/api/products
+![img_14.png](img_14.png) \
+http://localhost:8087/api/products/P01
+![img_15.png](img_15.png) \
+#### order-service
+![img_16.png](img_16.png)
+
 
 
 
