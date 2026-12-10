@@ -20,8 +20,8 @@ function initializeKeycloak(keycloak: KeycloakService) {
     keycloak.init({
       config: {
         url: 'http://localhost:8080',
-        realm: 'bdcc-realm',
-        clientId: 'ecom-client-ang',
+        realm: 'enset-realm',
+        clientId: 'app-test',
       },
       initOptions: {
         onLoad: 'check-sso',

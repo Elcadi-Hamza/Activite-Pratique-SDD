@@ -66,7 +66,10 @@ http://localhost:8088/api/orders/d939de9c-6d65-43ed-9eee-7dbfcdcd4657
 ![img_18.png](img_18.png) \
 
 ### Part 2.2 : https://www.youtube.com/watch?v=YQRYMKbfJTA
-
+add keycloak
+```shell
+npm install keycloak-angular keycloak-js
+```
 
 
 
